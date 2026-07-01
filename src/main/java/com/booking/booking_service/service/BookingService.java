@@ -13,4 +13,6 @@ public interface BookingService
     BookingResponse findById(Long id);
 
     List<BookingResponse> findAll();
+
+    void deleteByEventId(Long eventId);
 }

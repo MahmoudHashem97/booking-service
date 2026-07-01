@@ -32,4 +32,10 @@ public class BookingController implements BookingApi
     {
         return bookingService.findAll();
     }
+
+    @Override
+    public void deleteByEventId(Long eventId)
+    {
+        bookingService.deleteByEventId(eventId);
+    }
 }

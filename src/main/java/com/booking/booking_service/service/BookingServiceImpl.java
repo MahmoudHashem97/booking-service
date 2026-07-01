@@ -49,6 +49,13 @@ public class BookingServiceImpl implements BookingService
         return bookingMapper.toResponse(bookingRepository.findAll());
     }
 
+    @Override
+    @Transactional
+    public void deleteByEventId(Long eventId)
+    {
+        bookingRepository.deleteByEventId(eventId);
+    }
+
     private Booking getBooking(Long id)
     {
         return bookingRepository.findById(id)

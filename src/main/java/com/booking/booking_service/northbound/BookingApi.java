@@ -25,4 +25,8 @@ public interface BookingApi
 
     @GetMapping
     List<BookingResponse> findAll();
+
+    @DeleteMapping("/events/{eventId}")
+    @ResponseStatus(HttpStatus.NO_CONTENT)
+    void deleteByEventId(@PathVariable Long eventId);
 }
