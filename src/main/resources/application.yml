@@ -1,0 +1,22 @@
+spring:
+  application:
+    name: booking-service
+  datasource:
+    url: "jdbc:postgresql://localhost:5433/event_service?currentSchema=booking"
+    username: postgres
+    password: postgres
+  jpa:
+    open-in-view: false
+    show-sql: false
+  liquibase:
+    change-log: classpath:db/changelog/db.changelog-master.yml
+
+server:
+  port: 8082
+
+springdoc:
+  swagger-ui:
+    path: /swagger-ui.html
+
+event-service:
+  base-url: http://localhost:8081
